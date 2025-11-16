@@ -1,0 +1,352 @@
+/* Settings Page */
+ * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+.settings-page {
+  padding: 32px;
+  background: #f8fafc;
+  min-height: 100vh;
+  max-width: 100%;
+  overflow-x: hidden;
+
+  .settings-header {
+    margin-bottom: 32px;
+
+    .page-title {
+      font-size: 32px;
+      font-weight: 700;
+      color: #1e293b;
+      margin: 0 0 4px 0;
+      letter-spacing: -0.5px;
+    }
+
+    .page-subtitle {
+      font-size: 14px;
+      color: #64748b;
+      margin: 0;
+      font-weight: 500;
+    }
+  }
+
+  .settings-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    border-bottom: 2px solid #e2e8f0;
+
+    .settings-tab {
+      padding: 12px 24px;
+      background: none;
+      border: none;
+      font-size: 14px;
+      font-weight: 600;
+      color: #64748b;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -2px;
+      transition: all 0.2s ease;
+
+      &:hover {
+        color: #3b82f6;
+      }
+
+      &.active {
+        color: #3b82f6;
+        border-bottom-color: #3b82f6;
+      }
+    }
+  }
+
+  .settings-card {
+    border-radius: 16px !important;
+    border: 1px solid #e2e8f0 !important;
+    max-width: 100%;
+    overflow-x: hidden;
+
+    .MuiCardContent-root {
+      padding: 32px !important;
+    }
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 32px;
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 600;
+      color: #1e293b;
+      margin: 0 0 4px 0;
+    }
+
+    .card-subtitle {
+      font-size: 14px;
+      color: #64748b;
+      margin: 0;
+    }
+  }
+
+  .category-list,
+  .budget-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .category-item,
+  .budget-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s ease;
+    width: 100%;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    &:hover {
+      background: #f1f5f9;
+      border-color: #cbd5e1;
+    }
+  }
+
+  .category-item-info,
+  .budget-item-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .category-item-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .category-item-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e293b;
+  }
+
+  .category-item-actions {
+    display: flex;
+    gap: 4px;
+  }
+
+  /* Modal Form Sections */
+  .form-section {
+    margin: 24px 0 16px 0;
+
+    .form-label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: #475569;
+      margin-bottom: 12px;
+    }
+  }
+
+  .icon-picker {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+
+    .icon-option {
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      border: 2px solid #e2e8f0;
+      border-radius: 10px;
+      background: white;
+      cursor: pointer;
+      transition: all 0.2s ease;
+
+      &:hover {
+        border-color: #3b82f6;
+        transform: scale(1.05);
+      }
+
+      &.selected {
+        border-color: #3b82f6;
+        background: #eff6ff;
+      }
+    }
+  }
+
+  .color-picker {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+
+    .color-option {
+      width: 44px;
+      height: 44px;
+      border: 3px solid transparent;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      padding: 0;
+
+      &:hover {
+        transform: scale(1.1);
+      }
+
+      &.selected {
+        border-color: #1e293b;
+        box-shadow: 0 0 0 2px white, 0 0 0 4px #1e293b;
+      }
+    }
+  }
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    margin-top: 3rem;
+    padding: 20px 16px;
+    overflow-x: hidden;
+
+    .settings-header {
+      .page-title {
+        font-size: 24px;
+      }
+    }
+
+    .settings-tabs {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      
+      &::-webkit-scrollbar {
+        height: 4px;
+      }
+      
+      &::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 4px;
+      }
+    }
+
+    .settings-card {
+      .MuiCardContent-root {
+        padding: 20px !important;
+      }
+    }
+
+    .card-header {
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 24px;
+
+      button {
+        width: 100%;
+      }
+    }
+
+    .category-item,
+    .budget-item {
+      flex-direction: column;
+      align-items: flex-start;
+      
+      .category-item-actions {
+        width: 100%;
+        justify-content: flex-end;
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    padding: 16px 12px;
+
+    .settings-header {
+      .page-title {
+        font-size: 20px;
+      }
+      
+      .page-subtitle {
+        font-size: 13px;
+      }
+    }
+
+    .settings-tabs {
+      gap: 4px;
+      overflow-x: auto;
+      flex-wrap: nowrap;
+
+      .settings-tab {
+        flex-shrink: 0;
+        padding: 10px 16px;
+        font-size: 13px;
+        white-space: nowrap;
+      }
+    }
+
+    .category-item,
+    .budget-item {
+      padding: 12px;
+      gap: 8px;
+    }
+
+    .category-item-icon {
+      width: 36px;
+      height: 36px;
+      font-size: 18px;
+    }
+
+    .category-item-name {
+      font-size: 14px;
+    }
+
+    .category-item-actions {
+      gap: 2px;
+      
+      button {
+        min-width: 36px !important;
+        padding: 6px !important;
+      }
+    }
+
+    .icon-picker {
+      gap: 6px;
+
+      .icon-option {
+        width: 44px;
+        height: 44px;
+        font-size: 20px;
+      }
+    }
+
+    .color-picker {
+      gap: 10px;
+
+      .color-option {
+        width: 40px;
+        height: 40px;
+      }
+    }
+
+    .card-title {
+      font-size: 18px !important;
+    }
+
+    .card-subtitle {
+      font-size: 13px !important;
+    }
+  }
+}

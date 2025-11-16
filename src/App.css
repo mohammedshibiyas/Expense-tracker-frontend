@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  font-family: jost, sans-serif;
+}
+.date-input-filter {
+  padding: 8px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e293b;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.date-input-filter:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.date-input-filter:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Style the calendar icon */
+.date-input-filter::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 4px;
+  transition: all 0.2s ease;
+}
+
+.date-input-filter::-webkit-calendar-picker-indicator:hover {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .date-input-filter {
+    font-size: 13px;
+    padding: 7px 10px;
+  }
+}
+.row{
+  width: 100%;
+}
